@@ -9,7 +9,7 @@ This project focuses on clean product layouts using **Flexbox**, responsive sect
 
 ## Preview
 
-![SunMall UI](https://raw.githubusercontent.com/harshilfinava23/frontend-assignment-3/main/Medium/ProjectSS.webp)
+![SunMall UI](https://github.com/harshilfinava23/frontend-assignment-3/blob/main/Medium/ProjectSS.webp)
 
 ---
 
