@@ -13,7 +13,7 @@ body {
 }
 
 main {
-    height: 100%;
+    min-height: 100%;
     width: 100%;
     padding: 1% 2%;
     background-color: #fdf6ed;
@@ -90,7 +90,7 @@ a:hover {
 }
 
 .available h6 {
-    font-size:11px;
+    font-size: 11px;
     color: white;
 }
 
@@ -101,18 +101,20 @@ a:hover {
     outline: none;
     width: 120px;
 }
+
 .searchbar hr {
     height: 18px;
     border: none;
     border-left: 1px solid #ccc;
 }
- 
+
 .ri-search-line {
     color: #e8be6d;
     font-size: 18px;
 }
+
 .center {
-    height:60%;
+    min-height: 420px;
     width: 100%;
     display: flex;
     align-items: center;
@@ -128,6 +130,7 @@ a:hover {
     flex-direction: column;
     justify-content: space-evenly;
     position: relative;
+    padding-top: 1%;
 }
 
 .center-left p:nth-child(1) {
@@ -165,9 +168,11 @@ a:hover {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    padding: 20px 10px;
 }
 
 .buttons button:nth-child(1) {
+    border: none; cursor: pointer;
     width: 60%;
     background-color: #0f0f0f;
     color: white;
@@ -176,7 +181,7 @@ a:hover {
     display: flex;
     align-items: center;
     font-size: 100%;
-    font-width: 900;
+    font-weight: 200;
     gap: 40px;
 }
 
@@ -213,18 +218,18 @@ a:hover {
 .btn {
     color: green;
     font-weight: 900;
-    
+
 }
 
 .btn2 {
     color: rgb(216, 32, 32);
     font-weight: 900;
     font-size: 25px;
-    
+
 }
 
 .btn3 {
-    
+
     color: green;
     font-weight: 900;
 }
@@ -238,7 +243,7 @@ a:hover {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    
+
 }
 
 .icons {
@@ -274,26 +279,28 @@ a:hover {
     border: 1px solid red;
 }
 
-.icons p{
+.icons p {
     font-size: 100%;
     color: #81807e;
 }
-.icons h4{
+
+.icons h4 {
     color: #211f1c;
 }
 
 
 .center .center-img {
     width: 35%;
-    height: 100%;
+    min-height: 420px;
     position: relative;
 }
-.center-img img{
+
+.center-img img {
     position: absolute;
     height: 110%;
     width: 100%;
     left: -15%;
-    bottom: -5%;
+    bottom: -15%;
 }
 
 
@@ -348,14 +355,15 @@ a:hover {
 
 
 .bottom {
-    height: 30%;
+    padding: 20px 30px;
     width: 100%;
-    padding: 5px 30px;
+    min-height: 200px;
     border-radius: 20px;
     display: flex;
     align-items: center;
     background-image: url(https://w0.peakpx.com/wallpaper/486/532/HD-wallpaper-green-lantern-colores-colorful-fade-shadow-shadow-world-space.jpg);
     background-position: center;
+    background-size: cover;
 
 }
 
@@ -376,12 +384,12 @@ a:hover {
     color: white;
 }
 
-.flavours h3:hover,
-hr {
+.flavours h3:hover {
     opacity: 0.5;
 }
 
-hr {
+.flavours hr {
+    opacity: 0.5;
     height: fit-content;
 }
 
@@ -390,7 +398,7 @@ hr {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-    gap: 50px;
+    gap: 25px;
 }
 
 .change-btn {
@@ -411,8 +419,8 @@ hr {
 
 .category1 {
     width: 83%;
-    height: 100%;
-    padding: 20px;
+    height: 110%;
+    padding: 10px;
     display: flex;
     align-items: center;
     justify-content: space-evenly;
@@ -423,8 +431,8 @@ hr {
 }
 
 .wafers {
-    height: 100%;
-    width: 27%;
+    height: 160px;
+    width: 30%;
     display: flex;
     align-items: center;
     justify-content: right;
@@ -435,14 +443,14 @@ hr {
 
 .wafers img {
     height: 110%;
-    width: 50%;
+    width: 40%;
     position: absolute;
     left: -5%;
 }
 
 .wafers .wafers-details {
     height: 100%;
-    width: 50%;
+    width: 60%;
 }
 
 .wafers-details {
